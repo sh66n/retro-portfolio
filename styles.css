@@ -142,6 +142,29 @@ body::after {
   flex-wrap: wrap;
 }
 
+.nav-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  width: auto;
+  height: auto;
+  padding: 4px 2px;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 15px;
+  height: 2px;
+  background: #1f2a44;
+  transform-origin: center;
+  transition: transform 160ms ease, opacity 160ms ease;
+}
+
 .nav a,
 .link {
   color: var(--text);
@@ -220,10 +243,14 @@ h2 {
 }
 
 .hero-cta .btn:hover,
-.hero-cta .btn:focus-visible,
 .hero-cta .btn:active {
   transform: translate(3px, 3px);
   box-shadow: 0 0 0 #1f2a44;
+}
+
+.hero-cta .btn:focus-visible {
+  outline: 2px solid #1f2a44;
+  outline-offset: 2px;
 }
 
 .hero-cta .btn {
@@ -674,8 +701,67 @@ p {
   }
 
   .topbar {
-    align-items: flex-start;
-    flex-direction: column;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .brand {
+    flex: 1 1 auto;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-self: center;
+  }
+
+  .nav {
+    width: 100%;
+    order: 3;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2);
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    transition:
+      max-height 220ms ease,
+      opacity 180ms ease,
+      transform 180ms ease;
+  }
+
+  .topbar.nav-open .nav {
+    max-height: 240px;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .topbar.nav-open .nav-toggle span:nth-child(1) {
+    transform: translateY(5px) rotate(45deg);
+  }
+
+  .topbar.nav-open .nav-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .topbar.nav-open .nav-toggle span:nth-child(3) {
+    transform: translateY(-5px) rotate(-45deg);
+  }
+
+  .nav a {
+    text-align: center;
+    padding: 8px 10px;
+    border: 1px solid var(--line);
+    background: #fff8e9;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .hero-cta {

@@ -14,13 +14,24 @@
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-        <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <div class="page">
       <header class="topbar">
         <div class="brand">Shaan Edroos</div>
-        <nav class="nav" aria-label="Main">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-controls="main-nav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav" id="main-nav" aria-label="Main">
           <a href="#work">Work</a>
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
@@ -357,7 +368,6 @@
       </section>
     </div>
 
-        <script src="script.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>
-
