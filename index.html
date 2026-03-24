@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shaan Edroos</title>
+    <meta
+      name="description"
+      content="Portfolio of Shaan Edroos, a full-stack developer focused on practical systems and clean interfaces."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+        <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">Shaan Edroos</div>
+        <nav class="nav" aria-label="Main">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <section class="hero-grid reveal" id="top">
+        <div>
+          <h1>I build systems that actually get used.</h1>
+          <p class="identity">
+            Full-stack developer focused on booking systems, scheduling logic,
+            and clean UI.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#work">View Work</a>
+            <a
+              class="btn"
+              href="https://github.com/sh66n"
+              target="_blank"
+              rel="noreferrer"
+              >GitHub</a
+            >
+          </div>
+        </div>
+        <aside class="meta" aria-label="Developer profile">
+          <p>
+            Self-taught. Building production-minded software by shipping real
+            systems, then tightening the logic where it breaks.
+          </p>
+        </aside>
+      </section>
+
+      <section id="about" class="reveal">
+        <p class="kicker">About</p>
+        <h2>Learning by shipping, not by collecting tutorial clones.</h2>
+        <p>
+          I care about what systems do under pressure: conflicting bookings,
+          late updates, uneven demand, and the edge cases that show up once
+          people actually use the product.
+        </p>
+        <ul class="about-list">
+          <li>
+            Real-world systems: booking flows, scheduling rules, and dashboard
+            operations.
+          </li>
+          <li>
+            Backend logic first: state transitions, constraints, and predictable
+            behavior.
+          </li>
+          <li>
+            UI that stays clear under load: practical, minimal, and easy to
+            operate.
+          </li>
+        </ul>
+      </section>
+
+      <section id="work" class="reveal">
+        <p class="kicker">Projects</p>
+        <h2>Built as systems, presented as case studies.</h2>
+        <div class="projects-wrap">
+          <article class="project-featured">
+            <div>
+              <p class="kicker">Featured System</p>
+              <h3>Clubly</h3>
+              <p>
+                Online event registration and club operations platform for
+                student-driven college communities. Built to handle real event
+                lifecycles across departments, roles, groups, payments, and
+                points, without turning admin workflows into manual chaos.
+              </p>
+              <div class="clubly-pills" aria-label="Clubly highlights">
+                <span>Event Management</span>
+                <span>Clubs and Roles</span>
+                <span>Groups and Teams</span>
+                <span>Leaderboard and Points</span>
+                <span>Payments</span>
+                <span>Institution Auth</span>
+              </div>
+
+              <div class="inline-links" aria-label="Clubly links">
+                <a
+                  class="mini-link"
+                  href="https://clubly-vppcoe.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Live App</a
+                >
+              </div>
+
+              <div class="clubly-panels" aria-label="Clubly feature panels">
+                <article class="clubly-panel">
+                  <p class="mono">Operations</p>
+                  <p>
+                    Create, schedule, register, mark attendance, and publish
+                    event outcomes in one flow.
+                  </p>
+                </article>
+                <article class="clubly-panel">
+                  <p class="mono">Access Control</p>
+                  <p>
+                    Role-based permissions across Admin, Core Member, Volunteer,
+                    and User boundaries.
+                  </p>
+                </article>
+                <article class="clubly-panel">
+                  <p class="mono">Engagement</p>
+                  <p>
+                    Gamified points and rankings with college-wide and
+                    club-specific leaderboard views.
+                  </p>
+                </article>
+                <article class="clubly-panel">
+                  <p class="mono">Reliability</p>
+                  <p>
+                    Payment verification, mail notifications, and protected
+                    routes to keep state consistent.
+                  </p>
+                </article>
+              </div>
+
+              <div class="workflow-rail" aria-label="Clubly workflow">
+                <div class="workflow-step">
+                  <strong>01</strong
+                  ><span
+                    >Club admin creates event and registration
+                    constraints.</span
+                  >
+                </div>
+                <div class="workflow-step">
+                  <strong>02</strong
+                  ><span
+                    >Users join individually or through code-based groups.</span
+                  >
+                </div>
+                <div class="workflow-step">
+                  <strong>03</strong
+                  ><span>Attendance is marked and winners are assigned.</span>
+                </div>
+                <div class="workflow-step">
+                  <strong>04</strong
+                  ><span
+                    >Points and leaderboards update with audit-friendly
+                    behavior.</span
+                  >
+                </div>
+              </div>
+
+              <div class="stats-strip" aria-label="Clubly impact stats">
+                <article class="stat-card">
+                  <p class="mono">Users</p>
+                  <p class="stat-value">450+</p>
+                </article>
+                <article class="stat-card">
+                  <p class="mono">Groups</p>
+                  <p class="stat-value">300+</p>
+                </article>
+                <article class="stat-card">
+                  <p class="mono">Registrations</p>
+                  <p class="stat-value">250+</p>
+                </article>
+                <article class="stat-card">
+                  <p class="mono">Payments</p>
+                  <p class="stat-value">190+</p>
+                </article>
+                <article class="stat-card">
+                  <p class="mono">Events</p>
+                  <p class="stat-value">15+</p>
+                </article>
+              </div>
+            </div>
+            <aside class="side-block">
+              <p class="mono">Stack</p>
+              <div class="stack-chips" aria-label="Clubly tech stack">
+                <span>Next.js 15</span>
+                <span>React 19</span>
+                <span>TypeScript</span>
+                <span>MongoDB</span>
+                <span>Mongoose</span>
+                <span>NextAuth v5</span>
+                <span>Razorpay</span>
+                <span>Cloudinary</span>
+                <span>Nodemailer</span>
+              </div>
+            </aside>
+          </article>
+
+          <article class="project-system">
+            <div>
+              <p class="kicker">Logic-Heavy System</p>
+              <h3>Telemedicine Queue Optimizer</h3>
+              <p>
+                Priority-based scheduling for telemedicine that balances urgency
+                and fairness. The queue is not first-come-first-served by
+                default; it is explicitly scored and tuned.
+              </p>
+              <ul class="project-points">
+                <li>Weighted scoring: severity, wait time, and fairness.</li>
+                <li>Dynamic fairness boost to prevent starvation.</li>
+                <li>
+                  Configurable thresholds and weights for different care
+                  settings.
+                </li>
+                <li>Deterministic ranking plus simulation-friendly output.</li>
+              </ul>
+              <div class="formula">
+                <p class="mono">
+                  score = (0.50 x severity) + (0.30 x waitTimeNorm) + (0.20 x
+                  fairnessBoost)
+                </p>
+                <p class="mono">
+                  fairnessBoost = min(1, waitedMinutes / fairnessWindow)
+                </p>
+              </div>
+              <table
+                class="comparison"
+                aria-label="FIFO versus optimized queue comparison"
+              >
+                <thead>
+                  <tr>
+                    <th>Method</th>
+                    <th>Patient Order Snapshot</th>
+                    <th>Behavior</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>FIFO</td>
+                    <td>P2 -> P3 -> P1</td>
+                    <td>
+                      High urgency can wait too long if they arrived later.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Optimized</td>
+                    <td>P1 -> P2 -> P3</td>
+                    <td>
+                      Urgent cases surface quickly, with fairness increasing
+                      over time.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="insight">
+                Low-priority patients eventually surface, by design.
+              </p>
+            </div>
+            <aside class="side-block">
+              <p class="mono">npm usage</p>
+              <p class="mono import-snippet">
+                import { QueueOptimizer } from
+                '@sh66n/telemedicine-queue-optimizer';
+              </p>
+            </aside>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="reveal">
+        <p class="kicker">Skills</p>
+        <h2>Stack I use to ship practical systems.</h2>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <span class="skill-main">React / Next.js</span
+            ><span class="skill-tag">Frontend</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-main">HTML / CSS / JavaScript / TypeScript</span
+            ><span class="skill-tag">Web Development</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-main">Node.js</span
+            ><span class="skill-tag">Backend</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-main">MongoDB</span
+            ><span class="skill-tag">Database</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-main">Google OAuth + Role-Based Access</span
+            ><span class="skill-tag">Auth & Security</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-main">Java / C / C++ / Python</span
+            ><span class="skill-tag">Core Languages</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-main">Data Structures & Algorithms</span
+            ><span class="skill-tag">Problem Solving</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-main">System Design</span
+            ><span class="skill-tag">Scheduling, queues, dashboards</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-main">UI/UX + Figma</span
+            ><span class="skill-tag">Design Systems</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-main">Vercel + Git-Based Deployments</span
+            ><span class="skill-tag">Shipping</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="approach" class="reveal">
+        <p class="kicker">Thinking</p>
+        <h2>Behavior over decoration.</h2>
+        <div class="approach">
+          <p>I care more about system behavior than visual tricks.</p>
+          <p>Edge cases matter more than happy-path demos.</p>
+          <p>
+            I prefer simple, controllable architectures over fragile
+            overengineering.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="reveal">
+        <p class="kicker">Contact</p>
+        <h2>Reach out.</h2>
+        <div class="contact">
+          <a class="link" href="mailto:shaanedroos85@gmail.com"
+            >shaanedroos85@gmail.com</a
+          >
+          <a
+            class="link"
+            href="https://github.com/sh66n"
+            target="_blank"
+            rel="noreferrer"
+            >github.com/sh66n</a
+          >
+        </div>
+      </section>
+    </div>
+
+        <script src="script.js"></script>
+  </body>
+</html>
+
