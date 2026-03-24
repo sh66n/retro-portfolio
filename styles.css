@@ -162,7 +162,9 @@ body::after {
   height: 2px;
   background: #1f2a44;
   transform-origin: center;
-  transition: transform 160ms ease, opacity 160ms ease;
+  transition:
+    transform 160ms ease,
+    opacity 160ms ease;
 }
 
 .nav a,
@@ -242,10 +244,16 @@ h2 {
     color var(--fast);
 }
 
-.hero-cta .btn:hover,
 .hero-cta .btn:active {
   transform: translate(3px, 3px);
   box-shadow: 0 0 0 #1f2a44;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero-cta .btn:hover {
+    transform: translate(3px, 3px);
+    box-shadow: 0 0 0 #1f2a44;
+  }
 }
 
 .hero-cta .btn:focus-visible {
